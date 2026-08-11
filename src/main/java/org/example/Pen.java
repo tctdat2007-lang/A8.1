@@ -36,7 +36,6 @@ public class Pen {
         return "Drawing " + color;
     }
 
-
     public void changeColor(Color color) {
         if (capOn) {
             this.color = color;

@@ -14,6 +14,7 @@ public class StringManipulator {
         return str.toUpperCase();
     }
 
+
     public String convertToLowerCase(String str) {
         return str.toLowerCase();
     }

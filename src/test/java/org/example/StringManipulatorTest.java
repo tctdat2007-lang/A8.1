@@ -34,6 +34,7 @@ class StringManipulatorTest {
         assertEquals("hello", sm.convertToLowerCase("HELLO"));
     }
 
+
     @Test
     void testContainsSubstring() {
         StringManipulator sm = new StringManipulator();
